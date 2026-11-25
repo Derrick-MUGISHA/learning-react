@@ -4,9 +4,9 @@
   "description": "Learning React Chapter 5 sample for modular recipes with webpack",
   "main": "index.js",
   "scripts": {
-    "build": "webpack --mode development",
+    "build": "node init && webpack --mode development",
     "prestart": "npm run build",
-    "start": "serve ./dist"
+    "start": "node init && serve ./dist"
   },
   "repository": {
     "type": "git",
